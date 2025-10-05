@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    display: inline-block;
+    width: 450px;
+    height: 450px;
+    background-color: rgb(238, 122, 80);
+    margin: 40px;
+    border: 15px double rgb(197, 24, 197);
+}
+
+.box1{
+    display: inline-block;
+    padding: 140px;
+    align-items: center;
+}
+.box1 p{
+    color: black;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}

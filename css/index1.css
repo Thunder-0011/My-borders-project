@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    display: inline-block;
+    width: 450px;
+    height: 150px;
+    background-color: grey;
+    margin: 40px;
+    border-top: 5px solid blue;
+    border-bottom: 2.5px solid red;
+}
+.box1{
+    display: inline-block;
+    margin: 80px  10px 5px 0px;
+}
+.box1 p{
+    color: black;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}

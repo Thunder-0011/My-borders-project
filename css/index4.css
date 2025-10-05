@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    display: flex;
+    width: 500px;
+    height: 60px;
+    margin: 40px auto;
+    border: 5px dashed blue;
+    padding: 10px;
+}
+.box p{
+    margin: auto;
+    font-size: 30px;
+}
+
+.box1{
+    display: flex;
+    width: 500px;
+    height: 60px;
+    margin: 40px auto;
+    border: 5px dashed green;
+    padding: 10px;
+}
+.box1 p{
+    margin: auto;
+    font-size: 30px;
+}
